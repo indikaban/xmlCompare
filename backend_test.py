@@ -165,10 +165,10 @@ class BackendTester:
             # Create a simple XML file for testing
             xml_content = b'<?xml version="1.0"?><root><test>value</test></root>'
             files = {'uploaded_file': ('test.xml', BytesIO(xml_content), 'application/xml')}
-            data = {'s3_file_key': 'test.xml'}
+            params = {'s3_file_key': 'test.xml'}
             
             response = requests.post(f"{BACKEND_URL}/session/invalid-session/compare", 
-                                   files=files, data=data, timeout=10)
+                                   files=files, params=params, timeout=10)
             
             if response.status_code == 401:
                 self.log_test("XML Comparison (No Session)", True, 
