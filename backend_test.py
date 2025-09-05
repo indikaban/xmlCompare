@@ -376,6 +376,8 @@ class BackendTester:
             self.log_test("API Endpoints Existence", False, 
                         f"Some endpoints missing or unreachable")
             return False
+    
+    def run_all_tests(self):
         """Run all backend tests"""
         print(f"🚀 Starting Backend API Tests for XML Comparison Tool")
         print(f"📡 Testing against: {BACKEND_URL}")
