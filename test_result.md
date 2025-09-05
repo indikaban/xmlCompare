@@ -222,10 +222,7 @@ metadata:
 
 test_plan:
   current_focus:
-    - "AWS S3 credentials validation API"
-    - "S3 XML files listing API"
-    - "XML file comparison API"
-    - "File download from S3 API"
+    - "Frontend testing (not performed by testing agent)"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
