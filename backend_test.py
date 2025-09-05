@@ -400,6 +400,13 @@ class BackendTester:
         self.test_xml_comparison_without_session()
         self.test_comparison_history_without_session()
         
+        # Test XML comparison and file validation
+        self.test_xml_comparison_logic()
+        self.test_file_upload_validation()
+        
+        # Test API endpoints existence
+        self.test_api_endpoints_exist()
+        
         # Summary
         print("\n" + "=" * 80)
         print("📊 TEST SUMMARY")
